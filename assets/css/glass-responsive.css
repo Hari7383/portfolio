@@ -122,3 +122,9 @@ input,textarea,select{color:#fff!important;background-color:#202838!important}in
 @media (max-width:900px),(pointer:coarse){
   .contact-footer a,.detail-footer a,.inline-link,.brand{display:inline-flex;align-items:center;min-height:44px}
 }
+
+/* About portrait on phones/tablets: portrait-shaped frame, crop anchored to the top so the head is never cut */
+@media (max-width:900px){
+  .portrait-card{max-width:none}
+  .portrait-card img{height:auto;aspect-ratio:4/5;object-position:50% 0}
+}
